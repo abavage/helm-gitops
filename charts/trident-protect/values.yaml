@@ -10,8 +10,8 @@ helper-status-checker:
         name: "status-checker"
 
 
-csv: trident-protect-operator.v26.10.0
-clustername: thisthat
+csv: ""
+clustername: ""
 #nodeSelector:
 #  node-role.kubernetes.io/control-plane: ""
   
