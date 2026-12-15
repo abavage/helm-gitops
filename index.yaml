@@ -274,6 +274,15 @@ entries:
     version: 0.0.1
   cluster-monitoring:
   - apiVersion: v2
+    created: "2026-12-15T02:29:35.677247979Z"
+    description: Framework to enable platorm monitoring via SNS
+    digest: 2b98b80bf0121e5ba2412b2e388a3d4625d419353f6a92aeff01643006418951
+    name: cluster-monitoring
+    type: application
+    urls:
+    - https://github.com/abavage/helm-gitops/releases/download/cluster-monitoring-0.0.22/cluster-monitoring-0.0.22.tgz
+    version: 0.0.22
+  - apiVersion: v2
     created: "2026-09-28T00:02:45.374386795Z"
     description: Framework to enable platorm monitoring via SNS
     digest: 49156449d14679be83f4b0185baa75f96dae43752757bae55dcc3fc1190a9f89
@@ -1700,6 +1709,18 @@ entries:
     version: 0.0.1
   openshift-oadp:
   - apiVersion: v2
+    created: "2026-12-15T02:29:35.896278794Z"
+    dependencies:
+    - name: helper-status-checker
+      repository: https://abavage.github.io/helm-gitops
+      version: 4.0.16
+    description: Add the openshift-oadp operator
+    digest: 99a70f7c0cfb7041eed2a42e8d3df6211801378bc635c647862a302826954c1e
+    name: openshift-oadp
+    urls:
+    - https://github.com/abavage/helm-gitops/releases/download/openshift-oadp-0.0.6/openshift-oadp-0.0.6.tgz
+    version: 0.0.6
+  - apiVersion: v2
     created: "2026-10-16T07:01:51.528675475Z"
     dependencies:
     - name: helper-status-checker
@@ -2024,4 +2045,18 @@ entries:
     urls:
     - https://github.com/abavage/helm-gitops/releases/download/test-app-1-0.0.1/test-app-1-0.0.1.tgz
     version: 0.0.1
-generated: "2026-10-16T07:01:51.528846791Z"
+  trident-protect:
+  - apiVersion: v2
+    created: "2026-12-15T02:29:36.12582403Z"
+    dependencies:
+    - name: helper-status-checker
+      repository: https://abavage.github.io/helm-gitops/
+      version: 4.0.16
+    description: Helm chart to deploy trident-protect
+    digest: a180590ee5baf04fb7351d72dfc6d9578971ed03bde48e807059c5bc36cb9517
+    name: trident-protect
+    type: application
+    urls:
+    - https://github.com/abavage/helm-gitops/releases/download/trident-protect-0.0.2/trident-protect-0.0.2.tgz
+    version: 0.0.2
+generated: "2026-12-15T02:29:36.126094696Z"
