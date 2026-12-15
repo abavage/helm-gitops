@@ -1,0 +1,18 @@
+helper-status-checker:
+  enabled: true
+  approver: true
+  checks:
+    - operatorName: trident-protect-operator
+      subscriptionName: trident-protect-operator
+      namespace:
+        name: openshift-operators
+      serviceAccount:
+        name: "status-checker"
+
+
+csv: trident-protect-operator.v26.10.0
+clustername: thisthat
+#nodeSelector:
+#  node-role.kubernetes.io/control-plane: ""
+  
+

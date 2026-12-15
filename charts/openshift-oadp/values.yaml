@@ -4,6 +4,7 @@ helper-status-checker:
   checks:
     - operatorName: oadp-operator
       subscriptionName: redhat-oadp-operator
+      sleeptimer: 120
       namespace:
         name: openshift-adp
       serviceAccount:

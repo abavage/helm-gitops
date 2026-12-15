@@ -1,0 +1,45 @@
+apiVersion: protect.trident.netapp.io/v1
+kind: TridentProtect
+metadata:
+  labels:
+    app.kubernetes.io/name: trident-protect
+  name: trident-protect
+spec:
+  autoSupport:
+    enabled: true
+    image:
+      pullPolicy: IfNotPresent
+    url: https://support.netapp.com/put/AsupPut
+  clusterName: {{ .Values.clustername }}
+  connector:
+    enabled: false
+    image:
+      pullPolicy: IfNotPresent
+    logLevel: warn
+    skipRegister: false
+    skipTLSValidation: false
+  controller:
+    image:
+      pullPolicy: IfNotPresent
+  crCleanup:
+    enabled: false
+    timeout: 600
+  guestfs:
+    image:
+      pullPolicy: IfNotPresent
+  logLevel: info
+  namePrefix: trident-protect
+  namespace: trident-protect
+  preUpgrade:
+    enabled: false
+  restorePVCOwnerRefs: auto
+  utils:
+    image:
+      pullPolicy: IfNotPresent
+  webhook:
+    serviceName: tp-webhook-service
+    tlsSecretName: tp-webhook-tls
+  {{- with .Values.nodeSelector }}
+  nodeSelector: 
+    {{- toYaml . | nindent 4 }}
+  {{- end }}

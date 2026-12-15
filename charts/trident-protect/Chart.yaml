@@ -1,0 +1,10 @@
+dependencies:
+  - name: helper-status-checker
+    repository: https://abavage.github.io/helm-gitops/
+    version: 4.0.16
+
+apiVersion: v2
+name: trident-protect
+description: Helm chart to deploy trident-protect
+type: application
+version: 0.0.1
